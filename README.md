@@ -31,7 +31,7 @@ Windows 10／11，64 位元
 軟體內含Z80 CPU ,GG EMULATOR ,背景圖形處理,SPRITES 圖形處理,MIDI音效處理,抓取遊戲音樂,音樂轉樂譜,自動彈奏音樂等功能,通通免費
 硬體需使用本公司設計之FPGA專用板,板上附LCD及音效處理IC ,操作 FTDI 硬體需安裝 FTDI 驅動，並具備有效硬體與本機授權金鑰,可以即時編譯遊戲及音樂.
 
-
+使用說明請參考 : https://youtu.be/aq493jDMM30
 商標聲明與免責條款：
 Z80® 與 Zilog® 為 Zilog, Inc.（Littelfuse, Inc. 旗下公司）之註冊商標。
 65C02™ 與 W65C02S® 為 The Western Design Center, Inc. (WDC) 之商標或註冊商標。
